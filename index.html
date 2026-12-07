@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Schalk's Driving Academy | Driving School in Centurion, Pretoria South</title>
+<meta name="description" content="Schalk's Driving Academy – learner's licence, driving lessons and driving test preparation in Centurion (Pretoria South). Code 8/B manual. Book on WhatsApp: 082 651 9915.">
+<meta name="theme-color" content="#0e1a12">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"DrivingSchool","name":"Schalk's Driving Academy","telephone":"+27826519915","email":"schalksda@icloud.com",
+"address":{"@type":"PostalAddress","streetAddress":"144 Justin Cres, Eldoraigne","addressLocality":"Centurion","postalCode":"0157","addressCountry":"ZA"},
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"22"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"16:00"}]}
+</script>
+</head>
+<body>
+<div id="progress"></div>
+
+<!-- shared SVG car -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="car" viewBox="0 0 240 110">
+      <path d="M14 78 L18 56 Q24 34 52 30 L112 28 Q140 28 156 50 L206 56 Q228 60 228 78 L228 88 L14 88 Z" fill="#e5322d"/>
+      <path d="M60 36 L108 35 Q126 36 140 52 L56 52 Q54 42 60 36Z" fill="#2a3a46"/>
+      <path d="M62 38 L84 37 L84 50 L60 50Z" fill="#7fb1d1" opacity=".55"/>
+      <rect x="196" y="62" width="30" height="8" rx="4" fill="#ffe14d"/>
+      <rect x="12" y="62" width="10" height="9" rx="3" fill="#ff8a85"/>
+      <g class="wheel"><circle cx="62" cy="90" r="19" fill="#151515"/><circle cx="62" cy="90" r="9" fill="#444"/><path d="M62 81v18M53 90h18M56 84l12 12M68 84L56 96" stroke="#bbb" stroke-width="2"/></g>
+      <g class="wheel"><circle cx="178" cy="90" r="19" fill="#151515"/><circle cx="178" cy="90" r="9" fill="#444"/><path d="M178 81v18M169 90h18M172 84l12 12M184 84l-12 12" stroke="#bbb" stroke-width="2"/></g>
+    </symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.5h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88zM20.52 3.45A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></symbol>
+    <symbol id="fb" viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.97.93-1.97 1.89v2.26h3.35l-.53 3.49h-2.82V24C19.61 23.1 24 18.1 24 12.07z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol><symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17v-4l2-5h14l2 5v4M3 13h18M5 17h14"/><circle cx="7.5" cy="17" r="1.8"/><circle cx="16.5" cy="17" r="1.8"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.6 22 9.3 16.8 14 18.2 21 12 17.5 5.8 21 7.2 14 2 9.3 8.9 8.6"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol><symbol id="i-parking" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></symbol><symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></symbol><symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4"/><path d="M12 8v13M5 12v9h14v-9"/><path d="M12 8c-2-4-6-3-5 0 .7 1.5 3 1 5 0zM12 8c2-4 6-3 5 0-.7 1.5-3 1-5 0z"/></symbol><symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21.5l8.8-8.8a5 5 0 0 0 0-7.1z"/></symbol><symbol id="i-clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 2h6v4H9zM9 12h6M9 16h4"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a3 3 0 0 0-5 1.5c0 3 5 1.5 5 4.5a3 3 0 0 1-5 1.5M12 6.5v1.5M12 16v1.5"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol><symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></symbol></defs>
+</svg>
+
+<header class="site">
+  <div class="container nav">
+    <a href="index.html" class="brand" aria-label="Schalk's Driving Academy home">
+      <img src="logo.svg" alt="Schalk's Driving Academy logo">
+      <span>Schalk's Driving Academy<small>CENTURION · PRETORIA SOUTH</small></span>
+    </a>
+    <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="menu">
+      <a href="index.html" class="active">Home</a>
+      <a href="index.html#prices">Prices</a>
+      <a href="about.html">About</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-wa btn-sm" data-wa="I'd like to make an enquiry about driving lessons.">
+        <svg><use href="#wa"/></svg> WhatsApp
+      </a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="cloud k1"></div><div class="cloud k2"></div>
+  <div class="container">
+    <div>
+      <span class="status"><i class="dot"></i><span class="label">Checking hours…</span></span>
+      <h1>Pass your <span class="grad"><span id="typed">driving test</span><span class="cursor"></span></span> in Centurion</h1>
+      <p class="lead">Patient, personal, K53-focused lessons with Schalk – at the best possible price. I come to you anywhere in Centurion (Pretoria South).</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa" data-wa="I'd like to book a driving lesson. Please let me know your availability."><svg><use href="#wa"/></svg> Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="#prices">See price list</a>
+      </div>
+    </div>
+    <div class="hero-art reveal zoom">
+      <div class="badge-ring"></div>
+      <div class="photo">
+        <svg viewBox="0 0 240 110"><use href="#car"/></svg>
+        <img class="real" src="images/car.jpg" alt="Schalk's red driving school car" data-opt>
+      </div>
+      <span class="chip c1">4.3 on Google</span>
+      <span class="chip c2">Code 8/B Manual</span>
+      <span class="chip c3">We come to you</span>
+    </div>
+  </div>
+  <div class="road"></div>
+  <div class="roadcar"><svg viewBox="0 0 240 110"><use href="#car"/></svg></div>
+</section>
+
+<!-- ================= STATS ================= -->
+<section class="stats">
+  <div class="container">
+    <div class="stats-grid reveal">
+      <div class="stat"><b data-count="4.3" data-dec="1">0</b><span>Google rating</span></div>
+      <div class="stat"><b data-count="22">0</b><span>Google reviews</span></div>
+      <div class="stat"><b>8/B</b><span>Manual code</span></div>
+      <div class="stat"><b data-count="6" data-suffix=" days">0</b><span>Open every week</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="prices">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Price list</span>
+      <h2>Everything you need to get licensed</h2>
+      <p class="lead">Training with manual vehicle only (Code 8/B) · Area: Pretoria South (Centurion). Tap a service to message Schalk on WhatsApp with that exact request already typed.</p>
+    </div>
+
+    <div class="grid cols-3">
+      <article class="card reveal d1">
+        <div class="ico"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></div><h3>Learner's Licence</h3>
+        <p>Get set up and prepared for your learner's licence.</p>
+        <div class="price">R260 – R560</div>
+        <a class="btn btn-green" data-wa="I'd like help getting my learner's licence (R260 – R560). What do I need to bring and when can we start?">Ask about this</a>
+      </article>
+
+      <article class="card reveal d2">
+        <div class="ico"><svg class="ic" aria-hidden="true"><use href="#i-car"/></svg></div><h3>Driving Lesson</h3>
+        <p>A single 2-hour lesson with personal coaching.</p>
+        <div class="price">R480 <small>/ 2 hrs</small></div>
+        <a class="btn btn-green" data-wa="I'd like to book a single 2-hour driving lesson (R480). Which days and times are available?">Book a lesson</a>
+      </article>
+
+      <article class="card featured reveal d3">
+        <span class="ribbon">POPULAR</span>
+        <div class="ico"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg></div><h3>5 Driving Lessons</h3>
+        <p>10 hours of driving – the package most learners start with.</p>
+        <div class="price">R2 350 <small>/ 10 hrs</small></div>
+        <a class="btn btn-wa" data-wa="I'd like to book the 5 Driving Lessons package (10 hrs, R2 350). When can we schedule the first lesson?">Book 5 lessons</a>
+      </article>
+
+      <article class="card reveal d1">
+        <div class="ico"><svg class="ic" aria-hidden="true"><use href="#i-trophy"/></svg></div><h3>10 Driving Lessons</h3>
+        <p>20 hours of training – best value for nervous or new drivers.</p>
+        <div class="price">R4 500 <small>/ 20 hrs</small></div>
+        <a class="btn btn-green" data-wa="I'd like to book the 10 Driving Lessons package (20 hrs, R4 500). When can we schedule the first lesson?">Book 10 lessons</a>
+      </article>
+
+      <article class="card reveal d2">
+        <div class="ico"><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></div><h3>More than 10 Lessons</h3>
+        <p>R4 500 + R410 per additional lesson when a 5-lesson package is taken out; otherwise R480 applies for fewer than 5 lessons.</p>
+        <div class="price">R4 500 <small>+ R410 / extra lesson</small></div>
+        <a class="btn btn-green" data-wa="I think I'll need more than 10 lessons (R4 500 + R410 per additional lesson). Can you advise me?">Ask about this</a>
+      </article>
+
+      <article class="card reveal d3">
+        <div class="ico"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></div><h3>Confirm Driving Test Appointment</h3>
+        <p>Schalk helps you confirm your appointment at the DLTC (Drivers Licence Test Centre).</p>
+        <div class="price">R260 – R560</div>
+        <a class="btn btn-green" data-wa="I'd like help confirming my driving test appointment at the DLTC (R260 – R560).">Ask about this</a>
+      </article>
+
+      <article class="card reveal d1">
+        <div class="ico"><svg class="ic" aria-hidden="true"><use href="#i-car"/></svg></div><h3>Car for Driving Test</h3>
+        <p>Use Schalk's car on test day – familiar, prepared and ready.</p>
+        <div class="price">R670</div>
+        <a class="btn btn-green" data-wa="I'd like to use your car for my driving test (R670). Can we arrange a date?">Reserve the car</a>
+      </article>
+
+      <article class="card reveal d2">
+        <div class="ico"><svg class="ic" aria-hidden="true"><use href="#i-parking"/></svg></div><h3>Parking Lesson</h3>
+        <p>Per hour, part of a driving lesson – perfect your parking.</p>
+        <div class="price">R35 <small>/ hour</small></div>
+        <a class="btn btn-green" data-wa="I'd like to add a parking lesson (R35 per hour) to my driving lessons.">Add parking</a>
+      </article>
+
+      <article class="card reveal d3">
+        <div class="ico"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></div><h3>Own Car for Driving Test*</h3>
+        <p>Use your own vehicle for the test, with Schalk joining you for general support.</p>
+        <div class="price">R170</div>
+        <a class="btn btn-green" data-wa="I'll use my own car for my driving test and would like you to come along for support (R170). Is that possible?">Ask about this</a>
+      </article>
+    </div>
+    <p class="note reveal">* This is when you make use of your own vehicle for the driving test, but you want Schalk to go with you for general support. DLTC: Drivers Licence Test Centre.</p>
+  </div>
+</section>
+
+<!-- ================= WHY / CAR ================= -->
+<section style="background:#fff">
+  <div class="container split">
+    <div class="reveal left">
+      <span class="eyebrow">Why Schalk's</span>
+      <h2>The driving school with a difference</h2>
+      <p class="lead" style="margin:16px 0 18px">One of the best driving schools in Centurion, if not the best – with the personal touch and best possible value for your money.</p>
+      <ul class="tick">
+        <li>Personal needs attended to – patient, clear, supportive coaching</li>
+        <li>I come to you, at your home or work address within Centurion (Pretoria South)</li>
+        <li>K53-focused, well-structured lessons for safe driving for life</li>
+        <li>Calm help after a failed test – quick rebooking and extra practice</li>
+        <li>Honest, transparent pricing – no surprises</li>
+      </ul>
+      <a class="btn btn-dark" href="about.html" style="margin-top:20px">Meet Schalk →</a>
+    </div>
+    <div class="media reveal right">
+      <svg class="fallback" viewBox="0 0 240 110"><use href="#car"/></svg>
+      <img class="real" src="images/car.jpg" alt="Schalk's driving school car with contact number" data-opt>
+      <span class="tag">Look out for the red car · 082 651 9915</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REWARDS ================= -->
+<section>
+  <div class="container">
+    <div class="reward reveal zoom">
+      <div class="gift"><svg class="ic" aria-hidden="true"><use href="#i-gift"/></svg></div>
+      <div>
+        <h3>Refer a friend, get R480</h3>
+        <p>Refer a friend who joins successfully and you receive a free 2-hour driving lesson – or, if you were one of Schalk's previous clients, a cash bonus of the same value.</p>
+      </div>
+      <a class="btn btn-dark" data-wa="I'd like to refer a friend to Schalk's Driving Academy for the R480 reward. How do I do it?">Claim reward</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICE TABLE ================= -->
+<section style="background:#fff">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">At a glance</span>
+      <h2>Full price list</h2>
+      <p class="lead">Training with manual vehicle only · Code 8/B · Pretoria South (Centurion)</p>
+    </div>
+    <div class="tablewrap reveal">
+      <table>
+        <thead><tr><th>Service</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Learner's Licence</td><td>R260 – R560</td></tr>
+          <tr><td>Driving Lesson (2 hrs)</td><td>R480</td></tr>
+          <tr><td>5 Driving Lessons (10 hrs)</td><td>R2 350</td></tr>
+          <tr><td>10 Driving Lessons (20 hrs)</td><td>R4 500</td></tr>
+          <tr><td>More than 10 Lessons<small>When a 5-lesson package is taken out per additional lesson; otherwise the full R480 applies for fewer than 5 lessons</small></td><td>R4 500 + R410</td></tr>
+          <tr><td>Confirm Driving Test Appointment</td><td>R260 – R560</td></tr>
+          <tr><td>Car for Driving Test</td><td>R670</td></tr>
+          <tr><td>Parking Lesson<small>Per hour – part of a driving lesson</small></td><td>R35</td></tr>
+          <tr><td>Own Car for Driving Test*<small>Own vehicle for the test, with Schalk along for general support</small></td><td>R170</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section>
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Happy drivers</span>
+      <h2>Another licence in hand</h2>
+      <p class="lead">Learners who passed their driving test with Schalk's Driving Academy.</p>
+    </div>
+    <div class="gallery">
+      <figure class="reveal"><img src="images/pass-1.jpg" alt="Learner holding a new driver's licence" loading="lazy" data-opt><figcaption>Passed</figcaption></figure>
+      <figure class="reveal d1"><img src="images/pass-2.jpg" alt="Smiling learner with her new licence" loading="lazy" data-opt><figcaption>Licence in hand</figcaption></figure>
+      <figure class="reveal d2"><img src="images/pass-3.jpg" alt="New driver outside the test centre" loading="lazy" data-opt><figcaption>First-time pass</figcaption></figure>
+      <figure class="reveal"><img src="images/pass-4.jpg" alt="Learner showing her licence by a silver car" loading="lazy" data-opt><figcaption>Road-ready</figcaption></figure>
+      <figure class="reveal d1"><img src="images/pass-5.jpg" alt="Happy new licence holder" loading="lazy" data-opt><figcaption>Well done!</figcaption></figure>
+      <figure class="reveal d2"><img src="images/pass-6.jpg" alt="Learner celebrating a passed test" loading="lazy" data-opt><figcaption>Congratulations!</figcaption></figure>
+    </div>
+  </div>
+</section>
+<div class="lightbox" id="lightbox"><img alt="Enlarged photo"></div>
+
+<!-- ================= REVIEWS ================= -->
+<section class="reviews-bg" id="reviews">
+  <div class="container center section-head reveal">
+    <span class="eyebrow">Google reviews</span>
+    <h2>Loved by learners in Centurion</h2>
+    <div class="rating"><b>4.3</b><div><div class="stars">★★★★★</div><small>Based on 22 Google reviews</small></div></div>
+  </div>
+  <div class="marquee">
+    <div class="review"><div class="stars">★★★★★</div><p>Schalk is a fantastic instructor, not only did he teach me how to pass my test but also how to be a good driver overall. He teaches you how to be safe on the road.</p><div class="who"><i>C</i><div>Caelyn Williams<small>8 months ago</small></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>I had a very pleasant experience, from communication to the lessons themselves, everything was smooth. Mr Schalk was very detailed with his coaching and patient with me. I passed my drivers test on the first try.</p><div class="who"><i>T</i><div>Tiyang Phale<small>2 years ago</small></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>The instructor was patient, clear, and supportive throughout, especially after I failed my first road test.</p><div class="who"><i>U</i><div>Uyanda Dlomo<small>a year ago</small></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>Schalk is not just an instructor, but a mentor who genuinely cares about his students' success.</p><div class="who"><i>I</i><div>Irene Engelbrecht<small>2 years ago</small></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>He was patient, clear, and very knowledgeable, making sure I felt confident and safe at every step. The lessons were well-structured.</p><div class="who"><i>L</i><div>Lesedi Ledwaba<small>2 years ago</small></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>I experienced the driving teacher to be extremely patient while also having the necessary strictness to be an excellent teacher.</p><div class="who"><i>S</i><div>Samuel Grobler<small>3 years ago</small></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>Fully recommend Schalk if you are looking for a knowledgeable instructor with well-structured lessons!</p><div class="who"><i>B</i><div>Bandile Jack<small>3 years ago</small></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>It has taught me how to be a safe and sufficient driver. I would recommend Schalk Driving Academy to anyone and everyone.</p><div class="who"><i>J</i><div>Jaun-Claude Du Plessis<small>2 years ago</small></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>He is a very gentle teacher. He has a lot of patience. I would recommend him to anyone. Thank you Schalk!</p><div class="who"><i>L</i><div>Lee-Zaan Fourie<small>2 years ago</small></div></div></div>
+    <div class="review"><div class="stars">★★★★★</div><p>Schalk is a very good and trusted driving instructor. He is patient with the learner driver and makes an effort to get you ready for your drivers test.</p><div class="who"><i>S</i><div>Silver Wolf Girl<small>4 years ago</small></div></div></div>
+  </div>
+  <div class="container center" style="margin-top:40px">
+    <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Schalk%27s+Driving+School+Academy+Centurion+144+Justin+Cres+Eldoraigne" target="_blank" rel="noopener">Read all reviews on Google</a>
+  </div>
+</section>
+
+<!-- ================= HOURS / CTA ================= -->
+<section>
+  <div class="container split">
+    <div class="reveal left">
+      <span class="eyebrow">Opening hours</span>
+      <h2>When we're available</h2>
+      <ul class="hours" style="margin-top:20px">
+        <li data-day="1"><span>Monday</span><span>8 am – 5 pm</span></li>
+        <li data-day="2"><span>Tuesday</span><span>8 am – 5 pm</span></li>
+        <li data-day="3"><span>Wednesday</span><span>8 am – 5 pm</span></li>
+        <li data-day="4"><span>Thursday</span><span>8 am – 5 pm</span></li>
+        <li data-day="5"><span>Friday</span><span>8 am – 5 pm</span></li>
+        <li data-day="6"><span>Saturday</span><span>9 am – 4 pm</span></li>
+        <li data-day="0"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+    </div>
+    <div class="card reveal right" style="text-align:center;background:linear-gradient(160deg,var(--ink-2),#24502a);color:#fff">
+      <div class="ico" style="margin-inline:auto"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></div>
+      <h3>Ready to start driving?</h3>
+      <p style="color:rgba(255,255,255,.8);margin:10px 0 20px">Send Schalk a WhatsApp – he'll answer all your questions and I'll come to you anywhere in Centurion (Pretoria South).</p>
+      <a class="btn btn-wa" data-wa="I'd like to enquire about driving lessons in Centurion."><svg><use href="#wa"/></svg> Chat on WhatsApp</a>
+      <p style="margin-top:14px;color:#fff"><a href="tel:+27826519915">Tel: 082 651 9915</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container foot">
+    <div>
+      <a href="index.html" class="brand" style="margin-bottom:12px"><img src="logo.svg" alt="Logo"><span>Schalk's Driving Academy</span></a>
+      <p>The Driving School-Academy with a difference – proven through the clients who passed their driving test with us.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/p/Schalks-Driving-School-100036084235557/" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#fb"/></svg></a>
+        <a data-wa="I'd like to enquire about driving lessons." aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick links</h4>
+      <ul><li><a href="index.html">Home</a></li><li><a href="index.html#prices">Prices</a></li><li><a href="about.html">About Schalk</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>Address: 144 Justin Cres, Eldoraigne, Centurion, 0157</li>
+        <li><a href="tel:+27826519915">Tel: 082 651 9915</a></li>
+        <li><a href="mailto:schalksda@icloud.com">Email: schalksda@icloud.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copy">© <span id="year">2026</span> Schalk's Driving Academy · Centurion, South Africa</div>
+</footer>
+
+<!-- Floating WhatsApp menu -->
+<div class="wa-float">
+  <div class="wa-panel" id="waPanel">
+    <div class="wa-head"><img src="logo.svg" alt=""><div><b>Schalk's Driving Academy</b><small>Typically replies during opening hours</small></div></div>
+    <div class="wa-body">
+      <div class="bubble">Hello, what can I help you with? Tap an option and WhatsApp opens with your message ready.</div>
+      <div class="wa-opts">
+        <a data-wa="I'd like help getting my learner's licence.">Learner's licence</a>
+        <a data-wa="I'd like to book a driving lesson (R480 for 2 hrs).">Book a driving lesson</a>
+        <a data-wa="I'd like to book the 5 lesson package (R2 350).">5 lessons package</a>
+        <a data-wa="I'd like to book the 10 lesson package (R4 500).">10 lessons package</a>
+        <a data-wa="I'd like help confirming my driving test appointment.">Test appointment</a>
+        <a data-wa="I'd like to use your car for my driving test (R670).">Car for driving test</a>
+        <a data-wa="I'd like to ask about using my own car for the test with you along (R170).">Own car for test</a>
+        <a data-wa="I'd like to add a parking lesson.">Parking lesson</a>
+        <a data-wa="I have a question.">Something else</a>
+      </div>
+    </div>
+  </div>
+  <button class="wa-fab" id="waFab" aria-label="Chat on WhatsApp"><svg><use href="#wa"/></svg></button>
+</div>
+<button id="toTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
