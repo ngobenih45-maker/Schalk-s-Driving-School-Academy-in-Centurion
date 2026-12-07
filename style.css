@@ -58,7 +58,7 @@ header.site.scrolled{background:rgba(14,26,18,.92);backdrop-filter:blur(12px);pa
 @keyframes ripple{to{transform:scale(4);opacity:0}}
 
 /* ===== Hero ===== */
-.hero{min-height:100vh;min-height:100svh;background:radial-gradient(1200px 600px at 80% -10%,#2f6a14 0%,transparent 60%),linear-gradient(160deg,#0e1a12 0%,#17361b 55%,#1f4a1c 100%);color:#fff;display:flex;align-items:center;padding:130px 0 170px;overflow:hidden}
+.hero{min-height:100vh;min-height:100svh;background:linear-gradient(rgba(14,26,18,.72),rgba(14,26,18,.72)),url("car.jpg") center/cover no-repeat;color:#fff;display:flex;align-items:center;padding:130px 0 170px;overflow:hidden}
 .hero .container{position:relative;z-index:3;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 .hero h1{font-size:clamp(2.4rem,6.2vw,4.6rem);margin:16px 0 18px}
 .grad{background:linear-gradient(90deg,var(--yellow),#ff9d4d,var(--red),var(--yellow));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gradmove 6s linear infinite}
